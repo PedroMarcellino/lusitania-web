@@ -1,7 +1,39 @@
 <section id="contact" class="section contact">
    <div class="container contact-inner">
       <h2>Fale Conosco</h2>
+
+      <div class="form-card">
+         <form [formGroup]="form">
+
+            <div class="col-md-6 mb-3">
+               <label for="name">Nome Completo</label>
+               <input type="text" formControlName="name" placeholder="Nome Completo" class="form-control">
+            </div>
+
+            <div class="col-md-6 mb-3">
+               <label for="email">E-mail</label>
+               <input type="email" formControlName="email" placeholder="E-mail" class="form-control">
+            </div>
+
+            <div class="col-md-12 mb-3">
+               <label for="phone">Telefone</label>
+               <input type="text" formControlName="phone" placeholder="Telefone" class="form-control">
+            </div>
+
+            <div class="col-md-12 mb-3">
+               <label>Mensagem</label>
+               <textarea formControlName="message" rows="5" placeholder="Mensagem" class="form-control"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+               Enviar Mensagem
+            </button>
+
+         </form>
+      </div>
+
       <div class="contact-grid mb-5">
+
          <a class="contact-item" href="https://maps.google.com/?q=Rua+Brasil+221+Bairro+São+João" target="_blank"
             rel="noopener noreferrer">
             <i class="icons bi bi-geo-alt-fill"></i>
