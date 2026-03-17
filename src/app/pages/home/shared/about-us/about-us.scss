@@ -1,0 +1,73 @@
+.about {
+  background: #faf7f6; // “card”
+}
+
+.about-inner {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+  max-width: 980px;
+}
+
+@media (min-width: 768px) {
+  .about-inner {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}
+
+.about-text {
+  h2 {
+    margin: 0 0 18px;
+    color: #2b1b14;
+    font-size: clamp(28px, 3vw, 40px);
+  }
+
+  p {
+    color: rgba(0, 0, 0, 0.6);
+    line-height: 1.7;
+    margin: 0 0 14px;
+  }
+}
+
+.about-cards {
+  display: grid;
+  gap: 14px;
+}
+
+.info-card {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 16px;
+  border-radius: 14px;
+  background: #fff;
+
+  .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: rgba(214, 166, 74, 0.18);
+    color: #7a3d2a;
+    font-size: 18px;
+    flex: 0 0 auto;
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 13px;
+    color: #2b1b14;
+    letter-spacing: 0.02em;
+  }
+
+  p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+.icons {
+  font-size: 28px;
+}

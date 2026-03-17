@@ -1,0 +1,62 @@
+<section id="contact" class="section contact">
+   <div class="container contact-inner">
+      <h2>Fale Conosco</h2>
+
+      <div class="form-card">
+         <form [formGroup]="form">
+
+            <div class="col-md-6 mb-3">
+               <label for="name">Nome Completo</label>
+               <input type="text" formControlName="name" placeholder="Nome Completo" class="form-control">
+            </div>
+
+            <div class="col-md-6 mb-3">
+               <label for="email">E-mail</label>
+               <input type="email" formControlName="email" placeholder="E-mail" class="form-control">
+            </div>
+
+            <div class="col-md-12 mb-3">
+               <label for="phone">Telefone</label>
+               <input type="text" formControlName="phone" placeholder="Telefone" class="form-control">
+            </div>
+
+            <div class="col-md-12 mb-3">
+               <label>Mensagem</label>
+               <textarea formControlName="message" rows="5" placeholder="Mensagem" class="form-control"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+               Enviar Mensagem
+            </button>
+
+         </form>
+      </div>
+
+      <div class="contact-grid mb-5">
+
+         <a class="contact-item" href="https://maps.google.com/?q=Rua+Brasil+221+Bairro+São+João" target="_blank"
+            rel="noopener noreferrer">
+            <i class="icons bi bi-geo-alt-fill"></i>
+            <p>Rua Brasil, 221<br />Bairro São João</p>
+         </a>
+
+         <a class="contact-item" href="https://wa.me/5518981079833" target="_blank" rel="noopener noreferrer">
+            <i class="icons bi bi-telephone-fill"></i>
+            <p>(18) 98107-9833</p>
+         </a>
+
+         <a class="contact-item" href="https://www.instagram.com/casa.lusitania/" target="_blank"
+            rel="noopener noreferrer">
+            <i class="icons bi bi-instagram"></i>
+            <p>@casa.lusitania</p>
+         </a>
+      </div>
+
+      <div class="col-lg-12 mt-4 mt-lg-0">
+         <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.5735618002923!2d-50.44902560000004!3d-21.209092799999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x949643ed77bcd705%3A0x95aaa76644566843!2sClaudio%20Cabeleireiro!5e0!3m2!1spt-BR!2sbr!4v1773182284566!5m2!1spt-BR!2sbr"
+            width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+   </div>
+</section>
